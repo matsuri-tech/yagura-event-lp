@@ -47,10 +47,9 @@
     {{FORM_URL}}            - real matsuri-forms application URL, or "#" if the form
                                has not been created yet (operator should re-publish
                                the LP after creating the form so this becomes real)
-    {{NOTICE_URL}}          - Event Notice & Privacy Policy URL (YAGURA currently
-                               hardcodes this to the shared kikusan-mikoshi-2026
-                               notice.html for every event; see noticeUrlFor() in
-                               apps/web/index.html - intentionally not per-event)
+    {{NOTICE_URL}}          - link to the Event Notice & Privacy section; currently
+                               the in-page anchor "#privacy" (the section is part of
+                               this template, so it always belongs to this event)
     {{HERO_IMAGE_URL}}      - absolute URL to a hero photo if the operator supplied
                                one; otherwise defaults to a real, embedded photo for
                                the event's type (BG_PHOTOS in server/index.js/
@@ -97,11 +96,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mochi-Pounding Festival in Mukojima — For Hotel Guests</title>
-<meta name="description" content="Join Mochi-Pounding Festival in Mukojima at In front of the Mukojima 2-3 Neighborhood Association Hall on 2026-12-06. A local community event open to a limited number of hotel guests.">
+<title>Mochi-Pounding Festival in Mukojima — For Guests</title>
+<meta name="description" content="Join Mochi-Pounding Festival in Mukojima at In front of the Mukojima 2-3 Neighborhood Association Hall on Sun, Dec 6, 2026. A local community event open to a limited number of guests.">
 <meta name="robots" content="noindex">
-<meta property="og:title" content="Mochi-Pounding Festival in Mukojima — For Hotel Guests">
-<meta property="og:description" content="Join Mochi-Pounding Festival in Mukojima at In front of the Mukojima 2-3 Neighborhood Association Hall on 2026-12-06. A local community event open to a limited number of hotel guests.">
+<meta property="og:title" content="Mochi-Pounding Festival in Mukojima — For Guests">
+<meta property="og:description" content="Join Mochi-Pounding Festival in Mukojima at In front of the Mukojima 2-3 Neighborhood Association Hall on Sun, Dec 6, 2026. A local community event open to a limited number of guests.">
 <meta property="og:type" content="website">
 </head>
 <body>
@@ -181,6 +180,12 @@ section > .inner > p{margin-top:16px}
 .map a{background:#fff;color:var(--indigo-2);border-radius:999px;font-size:12.5px;font-weight:700;padding:10px 16px;text-decoration:none}
 
 .f-privacy{font-size:12.5px;opacity:.72;line-height:1.6;margin-top:18px}
+#privacy{font-size:14px;line-height:1.75}
+#privacy h3{font-size:15.5px;margin:26px 0 8px}
+#privacy ul{margin:8px 0;padding-left:20px}
+#privacy li{margin:6px 0}
+#privacy p{margin:8px 0}
+#privacy .p-note{font-size:13px;opacity:.75}
 .form-card{background:#fff;border-radius:6px;border-top:5px solid var(--vermilion);padding:26px 22px;box-shadow:0 16px 44px rgba(22,34,74,.12)}
 @container (min-width: 700px){ .form-card{padding:34px 38px} }
 
@@ -197,11 +202,11 @@ footer img{height:26px;width:auto;background:#fff;border-radius:6px;padding:4px 
 
   <div class="hero">
     <div class="inner">
-      <span class="kicker">FOR HOTEL GUESTS &mdash; LIMITED SPOTS</span>
+      <span class="kicker">FOR GUESTS &mdash; LIMITED SPOTS</span>
       <h1 class="title">Mochi-Pounding Festival in Mukojima</h1>
       <p class="lead">Join this local community event as a guest. Our staff will guide you through the details on the day.</p>
       <div class="badges">
-        <span class="badge">2026-12-06</span>
+        <span class="badge">Sun, Dec 6, 2026</span>
         <span class="badge">12:00–13:00</span>
         <span class="badge fee">¥1,000</span>
       </div>
@@ -213,7 +218,7 @@ footer img{height:26px;width:auto;background:#fff;border-radius:6px;padding:4px 
   <div class="kanban">
     <div class="inner">
       <div class="grid">
-        <div class="fact"><div class="k">DATE &amp; TIME</div><div class="v">2026-12-06</div><div class="s">12:00–13:00</div></div>
+        <div class="fact"><div class="k">DATE &amp; TIME</div><div class="v">Sun, Dec 6, 2026</div><div class="s">12:00–13:00</div></div>
         <div class="fact"><div class="k">VENUE</div><div class="v">In front of the Mukojima 2-3 Neighborhood Association Hall</div><div class="s">Our staff will walk you from the meeting point to the venue (about 3 minutes on foot).</div></div>
         <div class="fact"><div class="k">FEE</div><div class="v">¥1,000</div><div class="s">Paid on-site, in cash</div></div>
         <div class="fact"><div class="k">CAPACITY</div><div class="v">10 people</div><div class="s">Selection by lottery if applications exceed capacity</div></div>
@@ -248,7 +253,7 @@ footer img{height:26px;width:auto;background:#fff;border-radius:6px;padding:4px 
       <div class="sec-kick">NOTES</div>
       <h2 class="sec">Good to know</h2>
       <ul class="notes" style="margin-top:18px">
-        <li><b>Capacity &amp; Lottery</b>Applying does not guarantee a spot. If applications exceed capacity (10 people), participants will be chosen by lottery.</li><li><b>Meeting Point &amp; Time</b>The exact meeting point and time will be emailed only to selected guests.</li><li><b>Fee</b>¥1,000. Payable on-site, in cash, on the day.</li><li><b>Photo &amp; Video</b>The venue may be photographed or filmed for our promotional purposes. Consent is required in the application form.</li><li><b>Application Deadline</b>Please apply by 2026-12-05 12:00 JST.</li><li><b>Weather Policy</b>The event will proceed as scheduled in light rain. If cancelled, we will notify you by the morning of the event.</li><li><b>Emergency Contact</b>080-3356-9323</li><li><b>Special Notes</b>Held in light rain. Please pay the participation fee in cash on the day (¥1,000 per person, includes mochi to take home).</li>
+        <li><b>Capacity &amp; Lottery</b>Applying does not guarantee a spot. If applications exceed capacity (10 people), participants will be chosen by lottery.</li><li><b>Meeting Point &amp; Time</b>The exact meeting point and time will be emailed only to selected guests.</li><li><b>Fee</b>¥1,000. Payable on-site, in cash, on the day.</li><li><b>Photo &amp; Video</b>The venue may be photographed or filmed for our promotional purposes. Consent is required in the application form.</li><li><b>Application Deadline</b>Please apply by Sat, Dec 5, 2026, 12:00 (Japan Standard Time / JST).</li><li><b>Weather Policy</b>The event will proceed as scheduled in light rain. If cancelled, we will notify you by the morning of the event.</li><li><b>Special Notes</b>Held in light rain. Please pay the participation fee in cash on the day (¥1,000 per person, includes mochi to take home).</li>
       </ul>
       <div class="access">
         <div>
@@ -265,16 +270,49 @@ footer img{height:26px;width:auto;background:#fff;border-radius:6px;padding:4px 
     <div class="inner">
       <div class="sec-kick">ENTRY</div>
       <h2 class="sec">Application</h2>
-      <p style="margin-top:14px;font-size:14.5px">Fee: <strong>¥1,000</strong>. Spots are limited &mdash; if applications exceed capacity (10 people), guests are chosen by lottery. Application deadline: 2026-12-05 12:00 JST.</p>
+      <p style="margin-top:14px;font-size:14.5px">Fee: <strong>¥1,000</strong>. Spots are limited &mdash; if applications exceed capacity (10 people), guests are chosen by lottery. Application deadline: Sat, Dec 5, 2026, 12:00 (Japan Standard Time / JST).</p>
       <div class="form-card" style="margin-top:20px;text-align:center">
         <p style="font-size:15px;line-height:1.75">Tell us your reservation number, name, email, number of participants and any other details we ask for. Results are sent to the email address you provide.</p>
         <a class="cta" style="background:var(--vermilion);color:#fff;padding:16px 34px;font-size:16.5px;margin-top:20px;box-shadow:0 12px 28px rgba(232,64,45,.35)" href="https://docs.google.com/forms/d/e/1FAIpQLSfrwckuZ1ewIRpG4fINDWIiCd-9yvYmBKZadksMLfdDaXcgZQ/viewform" target="_blank" rel="noopener">APPLY <span aria-hidden="true">&rarr;</span></a>
-        <p class="f-privacy" style="margin-top:16px">The form opens in a new tab. Your details are used only to organize this event and are handled per our <a href="https://matsuri-tech.github.io/kikusan-mikoshi-2026/notice.html" target="_blank" rel="noopener">event notice &amp; privacy terms</a>.</p>
+        <p class="f-privacy" style="margin-top:16px">The form opens in a new tab. Your details are used only to organize this event and are handled per our <a href="#privacy">event notice &amp; privacy terms</a>.</p>
       </div>
     </div>
   </section>
 
-  <div class="stickycta"><a class="cta" href="#form">Apply &mdash; 2026-12-06 <span aria-hidden="true">&rarr;</span></a></div>
+  <section id="privacy">
+    <div class="inner">
+      <div class="sec-kick">BEFORE YOU APPLY</div>
+      <h2 class="sec">Event Notice &amp; Handling of Personal Information</h2>
+      <p style="margin-top:14px">This event is open to people who agree that we will use photos and video taken at the event for our PR &mdash; posting on our website and official social media, and providing them to media covering the event and to partner companies. If you agree with the following, please apply through the form.</p>
+      <h3>Please note</h3>
+      <ul>
+        <li>If there are more applicants than places, we select by lottery. We email the meeting point and time to selected guests who confirm they will attend, before the event day.</li>
+        <li>Any communication charges for applying or replying, round-trip transport to the venue, and any accommodation costs are borne by the guest.</li>
+        <li>The organizer accepts no liability for accidents, injury or illness during the event, loss of belongings, or other incidents. Please take part at your own responsibility, and if you are feeling unwell, please use your own judgment and refrain from taking part.</li>
+        <li>On the day, our staff may photograph the venue, including participants. How these are used is explained under &ldquo;Photography &amp; filming&rdquo; below.</li>
+      </ul>
+      <h3>Photography &amp; filming (consent to PR use)</h3>
+      <p>To record the day, our staff take photos and video. Photos and video that include participants may be posted on our website and official social media, and may be provided to news media covering the event and to partner companies for publication or broadcast. This use is separate from the purposes described in &ldquo;Handling of personal information&rdquo; below, so we only accept applications from people who agree to it.</p>
+      <ul>
+        <li>I agree to the use of photos and video taken at the event for the organizer&rsquo;s PR purposes (posting on the website, social media, etc.).</li>
+        <li>Please understand that we cannot contact you individually to confirm before publication.</li>
+      </ul>
+      <p class="p-note">News media may also cover and film the event independently. In that case, the handling of those photos and footage is the responsibility of that media organization and is outside this consent.</p>
+      <h3>Handling of personal information</h3>
+      <p>The personal information you enter when applying (name, contact details, etc.) is used only within the following purposes:</p>
+      <ul>
+        <li>Contacting you about the lottery result and responding to your inquiries</li>
+        <li>Checking attendees on the day of the event</li>
+        <li>Running and managing this event</li>
+      </ul>
+      <p>We do not use your personal information for any purpose beyond the above, and we never provide the personal information we hold to a third party without your consent. However, if we receive a formal disclosure request based on law from the police or a public authority, we may provide information within the necessary scope.</p>
+      <p>In operating the application form we use an external service (such as Google Forms). In that case we entrust the handling of personal information to that provider within the necessary scope, and we require appropriate safety-management measures of them.</p>
+      <p>For details on how personal information is handled, please also see our privacy policy, &ldquo;Handling of Personal Information&rdquo;: <a href="https://www.matsuri.tech/security" target="_blank" rel="noopener">https://www.matsuri.tech/security</a>.</p>
+      <p style="margin-top:18px"><b>Contact</b><br>matsuri technologies Inc. &mdash; Personal Information Protection Manager<br>Tel: +81-3-6228-0440</p>
+    </div>
+  </section>
+
+  <div class="stickycta"><a class="cta" href="#form">Apply &mdash; Sun, Dec 6, 2026 <span aria-hidden="true">&rarr;</span></a></div>
   <footer><img src="data:image/webp;base64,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" alt="matsuri technologies"><span>&copy; 2026 matsuri technologies Inc.</span><span>Published via YAGURA</span></footer>
 </div>
 </div>
